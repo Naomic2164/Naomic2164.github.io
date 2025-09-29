@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="leaderboard-container">
+    <h1>🏆 Player Leaderboard</h1>
+    
+    <input type="text" id="search" placeholder="Search by name or country..." />
+
+    <table id="leaderboard">
+      <thead>
+        <tr>
+          <th data-sort="rank">Rank</th>
+          <th>Avatar</th>
+          <th data-sort="firstName">First Name</th>
+          <th data-sort="lastName">Last Name</th>
+          <th data-sort="score">Score</th>
+          <th data-sort="level">Level</th>
+          <th data-sort="joinDate">Join Date</th>
+          <th data-sort="country">Country</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="pagination">
+      <button id="prev">⬅ Prev</button>
+      <span id="page-info"></span>
+      <button id="next">Next ➡</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
